@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "error": "#ba1a1a",
+            "surface": "#f7f9fb",
+            "on-surface": "#191c1e",
+            "tertiary": "#004c4c",
+            "surface-dim": "#d8dadc",
+            "tertiary-fixed": "#a2f0f0",
+            "on-tertiary": "#ffffff",
+            "surface-bright": "#f7f9fb",
+            "primary-fixed": "#dae2ff",
+            "on-secondary-container": "#00734c",
+            "background": "#f7f9fb",
+            "primary": "#003d9b",
+            "secondary-fixed-dim": "#65dca4",
+            "on-primary": "#ffffff",
+            "surface-container-low": "#f2f4f6",
+            "surface-container-highest": "#e0e3e5",
+            "error-container": "#ffdad6",
+            "tertiary-container": "#006666",
+            "surface-container-high": "#e6e8ea",
+            "primary-fixed-dim": "#b2c5ff",
+            "on-primary-fixed-variant": "#0040a2",
+            "on-surface-variant": "#434654",
+            "surface-tint": "#0c56d0",
+            "on-background": "#191c1e",
+            "inverse-primary": "#b2c5ff",
+            "tertiary-fixed-dim": "#86d4d3",
+            "secondary": "#006c47",
+            "on-secondary-fixed-variant": "#005235",
+            "on-secondary-fixed": "#002113",
+            "surface-container": "#eceef0",
+            "on-tertiary-fixed": "#002020",
+            "on-tertiary-container": "#93e1e0",
+            "on-error-container": "#93000a",
+            "inverse-on-surface": "#eff1f3",
+            "on-error": "#ffffff",
+            "inverse-surface": "#2d3133",
+            "on-secondary": "#ffffff",
+            "outline": "#737685",
+            "on-primary-fixed": "#001848",
+            "on-primary-container": "#c4d2ff",
+            "secondary-container": "#82f9be",
+            "surface-variant": "#e0e3e5",
+            "outline-variant": "#c3c6d6",
+            "surface-container-lowest": "#ffffff",
+            "secondary-fixed": "#82f9be",
+            "primary-container": "#0052cc",
+            "on-tertiary-fixed-variant": "#004f50"
+          },
+          fontFamily: {
+            "headline": ["Manrope"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-fixed">
+<!-- Shared TopAppBar -->
+<header class="bg-white/80 backdrop-blur-lg shadow-sm shadow-slate-200/50 fixed top-0 left-0 right-0 z-50 h-16 flex justify-between items-center px-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center overflow-hidden">
+<img alt="Support Agent Profile" class="w-full h-full object-cover" data-alt="Female doctor smiling portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcaLfspi8tmTcbA29iEAJ1OebHGK4sGCnTStGlTH3Tf4y44qsE6t_r8BnhtfJnsjETzpmfI0B-7v8b76dsP5zOhA_GNNe1XnW2Jr5j5pN2JYPrdPxE5bp0F7iNht6iULkv00v1Hd-ZfH6-YUtPy1pAeO2yJO8t0C4fUVIzCagEm9gprvhQO21kuq3KLANBosfsKcf2-OQQ7-Igya1Z5Vy2WlgUK8UWaBoz3mT8dyxKaUf71mtOcdLlWAQMVDCfG-3lv0A55ksTxZ_8"/>
+</div>
+<span class="text-xl font-extrabold font-headline text-blue-900 tracking-tight">Editorial Clinical</span>
+</div>
+<div class="text-blue-800 hover:bg-slate-100 transition-all p-2 rounded-full active:scale-95">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 pb-32 px-6 max-w-md mx-auto min-h-screen">
+<!-- Search Section -->
+<section class="mb-10">
+<h1 class="font-headline text-3xl font-extrabold text-primary mb-6 tracking-tight leading-tight">Help Center</h1>
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline">search</span>
+</div>
+<input class="w-full h-14 pl-12 pr-4 bg-surface-container-low border-none rounded-2xl font-medium focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all placeholder:text-outline-variant" placeholder="How can we help?" type="text"/>
+</div>
+</section>
+<!-- FAQ Categories: Bento Style -->
+<section class="mb-10">
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest p-5 rounded-3xl shadow-sm border-b-4 border-primary/5 active:scale-95 transition-transform">
+<div class="w-10 h-10 bg-primary-fixed rounded-xl flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary">calendar_today</span>
+</div>
+<span class="font-headline font-bold text-on-surface block mb-1">Appointments</span>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest font-bold">Booking &amp; Changes</p>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-3xl shadow-sm border-b-4 border-secondary/5 active:scale-95 transition-transform">
+<div class="w-10 h-10 bg-secondary-container rounded-xl flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-on-secondary-container">payments</span>
+</div>
+<span class="font-headline font-bold text-on-surface block mb-1">Billing</span>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest font-bold">Claims &amp; Payments</p>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-3xl shadow-sm border-b-4 border-tertiary/5 active:scale-95 transition-transform">
+<div class="w-10 h-10 bg-tertiary-fixed rounded-xl flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-tertiary">description</span>
+</div>
+<span class="font-headline font-bold text-on-surface block mb-1">My Records</span>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest font-bold">Labs &amp; History</p>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-3xl shadow-sm border-b-4 border-primary-container/5 active:scale-95 transition-transform">
+<div class="w-10 h-10 bg-primary-fixed-dim rounded-xl flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary-fixed-variant">settings_suggest</span>
+</div>
+<span class="font-headline font-bold text-on-surface block mb-1">Tech Support</span>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest font-bold">App &amp; Login</p>
+</div>
+</div>
+</section>
+<!-- Top Questions: Tonal Layering -->
+<section class="mb-10">
+<div class="flex items-center justify-between mb-6">
+<h2 class="font-headline text-xl font-bold text-on-surface tracking-tight">Top Questions</h2>
+<span class="text-primary text-xs font-bold uppercase tracking-widest">View All</span>
+</div>
+<div class="space-y-3">
+<div class="bg-surface-container-low p-5 rounded-2xl flex items-center justify-between group active:bg-surface-container-highest transition-colors">
+<span class="font-semibold text-on-surface">How do I reschedule?</span>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">chevron_right</span>
+</div>
+<div class="bg-surface-container-low p-5 rounded-2xl flex items-center justify-between group active:bg-surface-container-highest transition-colors">
+<span class="font-semibold text-on-surface">Where are my lab results?</span>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">chevron_right</span>
+</div>
+<div class="bg-surface-container-low p-5 rounded-2xl flex items-center justify-between group active:bg-surface-container-highest transition-colors">
+<span class="font-semibold text-on-surface">Is my insurance accepted?</span>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- Support Actions: The Sanctuary Section -->
+<section class="bg-tertiary-fixed rounded-[2.5rem] p-8 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary/10 rounded-full -mr-10 -mt-10 blur-2xl"></div>
+<div class="relative z-10">
+<h3 class="font-headline text-2xl font-extrabold text-on-tertiary-fixed mb-2 tracking-tight">Still need help?</h3>
+<p class="text-on-tertiary-fixed-variant mb-6 font-medium">Our clinical support team is available 24/7 for your urgent inquiries.</p>
+<div class="space-y-4">
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary py-4 px-6 rounded-2xl font-bold shadow-lg shadow-primary/20 flex items-center justify-center gap-3 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">forum</span>
+            Live Chat
+          </button>
+<button class="w-full bg-surface-container-lowest text-primary py-4 px-6 rounded-2xl font-bold flex items-center justify-center gap-3 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">mail</span>
+            Email Support
+          </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Shared BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 backdrop-blur-lg rounded-t-3xl shadow-[0_-4px_24px_rgba(0,0,0,0.04)]">
+<a href="code3.html" class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 hover:text-blue-600 transition-all active:scale-90">
+<span class="material-symbols-outlined">home</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-wider mt-1">Home</span>
+</a>
+<!-- Records -->
+<a class="flex flex-col items-center justify-center text-slate-400 px-4 py-2 hover:text-[#006a63] active:scale-90 duration-150 transition-all" href="code1.html">
+<span class="material-symbols-outlined">description</span>
+<span class="font-['Inter'] font-medium text-[10px] tracking-wide uppercase mt-1">Records</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 px-4 py-2 hover:text-[#006a63] active:scale-90 duration-150 transition-all" href="code6.html">
+<span class="material-symbols-outlined">support_agent</span>
+<span class="font-['Inter'] font-medium text-[10px] tracking-wide uppercase mt-1">Support</span>
+</a>
+<!-- Health -->
+<a class="flex flex-col items-center justify-center text-slate-400 px-4 py-2 hover:text-[#006a63] active:scale-90 duration-150 transition-all" href="#">
+<span class="material-symbols-outlined">monitor_heart</span>
+<span class="font-['Inter'] font-medium text-[10px] tracking-wide uppercase mt-1">Health</span>
+</a>
+</nav>
+</body></html>
